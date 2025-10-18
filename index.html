@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Anniversary ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-top: 50px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin: 0 30px;
+      line-height: 1.6;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    img.main {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 20px 0;
+      box-shadow: 0 0 20px rgba(255,255,255,0.5);
+      animation: zoomIn 2s ease-in-out;
+    }
+
+    audio {
+      margin: 20px 0 50px;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 20px;
+      animation: float 5s infinite;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px;
+      padding-bottom: 60px;
+    }
+
+    .gallery img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.4);
+      transition: transform 0.4s ease;
+      opacity: 0;
+      animation: fadeInUp 1s forwards;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-600px); opacity: 0; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 Happy Anniversary Sayangg 💖</h1>
+  <img src="fotokita.jpg" alt="Foto Kita" class="main"> <!-- ganti dengan foto utama -->
+  <p>
+    Hari ini bukan cuma tentang tanggal, tapi tentang perjalanan kita berdua — semua cerita, tawa, dan hal-hal kecil yang cuma kita yang tahu. Dari awal kenal sampai sekarang, aku masih suka heran gimana bisa aku seberuntung ini, punya seseorang yang sesabar dan sepeduli kamu.
+
+Kita udah banyak banget lewat bareng, dari yang lucu sampai yang bikin nangis. Kadang ada waktu di mana kita gak baik-baik aja, tapi entah gimana, selalu ada cara buat balik saling nyari lagi. Mungkin karena di ujung semua rasa capek dan marah itu, aku cuma pengen kamu yang tenang di samping aku.
+
+Aku gak butuh hal besar buat bahagia, cukup liat kamu senyum dan tahu kamu masih di sini, itu aja udah cukup. Kamu tuh rumah buat aku — tempat paling nyaman, paling jujur, dan paling aku pengen pulang.
+
+Terima kasih ya udah tetap bertahan sejauh ini, udah sabar banget ngadepin aku, dan udah kasih rasa yang gak semua orang bisa dapetin. Selamat anniversary, sayang. Semoga kita terus sama-sama, gak cuma hari ini, tapi sampai nanti, di semua waktu yang bakal datang 💕<br>
+    Terima kasih udah selalu sabar, ngertiin aku, dan tetap bertahan sejauh ini. ❤️<br><br>
+    Semoga hubungan ini terus langgeng sampai ke pelaminan nanti ❤️
+  </p>
+
+  <audio controls autoplay loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung pemutar musik.
+  </audio>
+
+  <h2>our memories</h2>
+  <div class="gallery">
+    <img src="kenangan1.jpg" alt="Kenangan 1">
+    <img src="kenangan2.jpg" alt="Kenangan 2">
+    <img src="kenangan3.jpg" alt="Kenangan 3">
+    <img src="kenangan4.jpg" alt="Kenangan 4">
+    <img src="kenangan5.jpg" alt="Kenangan 5">
+  </div>
+
+  <script>
+    // efek love melayang
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.textContent = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>
